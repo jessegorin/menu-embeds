@@ -1,4 +1,4 @@
-/*! Chowly menu embed — store 23385 — generated 2026-12-09
+/*! Chowly menu embed — store 23385 — generated 2026-12-11
  * Paste onto any site:
  *   <div id="chowly-menu"></div>
  *   <script src="https://jessegorin.github.io/menu-embeds/menu-23385.js"></script>
